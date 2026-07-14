@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://cy666uo35h0mg"]
+
+[ext_resource type="Script" uid="uid://dcqvxxsu3s3hb" path="res://Scripts/palyer.gd" id="1_5vmc2"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_h4t55"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_h4t55"]
+
+[node name="palyer" type="CharacterBody3D" unique_id=457358584]
+collision_priority = 2.0
+script = ExtResource("1_5vmc2")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=995796656]
+shape = SubResource("CapsuleShape3D_h4t55")
+debug_color = Color(0.9254902, 0.105882354, 0.6156863, 0.59607846)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=655118654]
+mesh = SubResource("CapsuleMesh_h4t55")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=665370710]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.44405574, 0)

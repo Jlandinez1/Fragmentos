@@ -1,0 +1,54 @@
+[gd_scene format=3 uid="uid://cpdcbtam6uuop"]
+
+[ext_resource type="PackedScene" uid="uid://b808vut1t5v63" path="res://Assets/retro_house_pack/models/glb/house1.glb" id="1_ekktk"]
+[ext_resource type="Texture2D" uid="uid://bmhnib7o0qc1n" path="res://Assets/retro_house_pack/textures/1024x1024/house1_tex2.png" id="2_u85mr"]
+[ext_resource type="Texture2D" uid="uid://d3cxm1srjy327" path="res://Assets/retro_house_pack/textures/1024x1024/house1_tex1.png" id="3_utug6"]
+[ext_resource type="Texture2D" uid="uid://ch3yxiaaty0q6" path="res://Assets/retro_house_pack/textures/1024x1024/house1_tex3.png" id="4_do2or"]
+[ext_resource type="PackedScene" uid="uid://virthuje0yu4" path="res://Assets/retro_house_pack/models/Col/house1.glb" id="5_utug6"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2r7g5"]
+albedo_texture = ExtResource("2_u85mr")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_nod8t"]
+albedo_texture = ExtResource("3_utug6")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_y858y"]
+albedo_texture = ExtResource("4_do2or")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fuevw"]
+albedo_texture = ExtResource("4_do2or")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fp2k7"]
+albedo_texture = ExtResource("2_u85mr")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3n5eu"]
+albedo_texture = ExtResource("2_u85mr")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6j5qa"]
+albedo_texture = ExtResource("3_utug6")
+
+[node name="house12" unique_id=402838182 instance=ExtResource("1_ekktk")]
+
+[node name="house1" parent="." index="0" unique_id=153004428]
+material_override = SubResource("StandardMaterial3D_2r7g5")
+
+[node name="house1_door1" parent="house1" index="0" unique_id=1593759330]
+material_override = SubResource("StandardMaterial3D_nod8t")
+
+[node name="house1_door2" parent="house1" index="1" unique_id=163777222]
+material_override = SubResource("StandardMaterial3D_y858y")
+
+[node name="house1_door3" parent="house1" index="2" unique_id=2073491492]
+material_override = SubResource("StandardMaterial3D_fuevw")
+
+[node name="house1_door_closet1" parent="house1" index="3" unique_id=1277228169]
+material_override = SubResource("StandardMaterial3D_fp2k7")
+
+[node name="house1_door_closet2" parent="house1" index="4" unique_id=578501753]
+material_override = SubResource("StandardMaterial3D_3n5eu")
+
+[node name="house1_windows" parent="house1" index="5" unique_id=1930733975]
+material_override = SubResource("StandardMaterial3D_6j5qa")
+
+[node name="house2" parent="." index="1" unique_id=884144787 instance=ExtResource("5_utug6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0031967834, 0, 0.026184082)

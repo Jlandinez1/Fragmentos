@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://bnrh5b7lmqtoh"]
+
+[ext_resource type="PackedScene" uid="uid://cpdcbtam6uuop" path="res://Scenes/House1.tscn" id="1_bo1nx"]
+[ext_resource type="PackedScene" uid="uid://cy666uo35h0mg" path="res://Scenes/palyer.tscn" id="1_jjgbg"]
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_8w0r3"]
+
+[sub_resource type="HeightMapShape3D" id="HeightMapShape3D_jjgbg"]
+
+[node name="main" type="Node3D" unique_id=1480205148]
+
+[node name="house12" parent="." unique_id=402838182 instance=ExtResource("1_bo1nx")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.44521964, -0.20000029, -4.020626)
+
+[node name="Suelo" type="RigidBody3D" parent="." unique_id=1215931698]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.2, 0)
+
+[node name="Suelo-Mesh" type="MeshInstance3D" parent="Suelo" unique_id=1365648200]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 0, 0, 0)
+mesh = SubResource("PlaneMesh_8w0r3")
+
+[node name="Suelo-Col" type="CollisionShape3D" parent="Suelo" unique_id=1410276243]
+transform = Transform3D(150, 0, 0, 0, 150, 0, 0, 0, 150, 0, 0, 0)
+shape = SubResource("HeightMapShape3D_jjgbg")
+debug_color = Color(0.9908498, 0, 0.27898636, 0.41960785)
+
+[node name="palyer" parent="." unique_id=457358584 instance=ExtResource("1_jjgbg")]
+transform = Transform3D(0.6, 0, 0, 0, 0.6, 0, 0, 0, 0.6, 0, 1.7733443, 0.056586027)
