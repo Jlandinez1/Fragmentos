@@ -4,6 +4,9 @@
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_h4t55"]
 
+[sub_resource type="ORMMaterial3D" id="ORMMaterial3D_lh3iw"]
+albedo_color = Color(0, 1, 0.5647059, 1)
+
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_h4t55"]
 
 [node name="palyer" type="CharacterBody3D" unique_id=457358584]
@@ -15,6 +18,7 @@ shape = SubResource("CapsuleShape3D_h4t55")
 debug_color = Color(0.9254902, 0.105882354, 0.6156863, 0.59607846)
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=655118654]
+material_override = SubResource("ORMMaterial3D_lh3iw")
 mesh = SubResource("CapsuleMesh_h4t55")
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=665370710]
