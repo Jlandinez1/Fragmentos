@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://b808vut1t5v63" path="res://Assets/retro_house_pack/models/glb/house1.glb" id="1_ekktk"]
 [ext_resource type="Texture2D" uid="uid://bmhnib7o0qc1n" path="res://Assets/retro_house_pack/textures/1024x1024/house1_tex2.png" id="2_u85mr"]
+[ext_resource type="PackedScene" uid="uid://b8k7ylrdvgk0x" path="res://Scenes/Casa/door.tscn" id="3_do2or"]
 [ext_resource type="Texture2D" uid="uid://d3cxm1srjy327" path="res://Assets/retro_house_pack/textures/1024x1024/house1_tex1.png" id="3_utug6"]
 [ext_resource type="Texture2D" uid="uid://ch3yxiaaty0q6" path="res://Assets/retro_house_pack/textures/1024x1024/house1_tex3.png" id="4_do2or"]
 
@@ -50,6 +51,8 @@ shape = SubResource("ConcavePolygonShape3D_u85mr")
 
 [node name="house1_door1" parent="house1" index="1" unique_id=1063654002]
 material_override = SubResource("StandardMaterial3D_utug6")
+
+[node name="Door" parent="house1/house1_door1" index="0" unique_id=911639898 instance=ExtResource("3_do2or")]
 
 [node name="house1_door2" parent="house1" index="2" unique_id=1124338249]
 material_override = SubResource("StandardMaterial3D_y858y")

@@ -1,0 +1,58 @@
+[gd_scene format=4 uid="uid://b8k7ylrdvgk0x"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5gli4"]
+resource_name = "house1"
+cull_mode = 2
+metallic = 1.0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_srg0t"]
+_surfaces = [{
+"aabb": AABB(0, 0, 0, 1, 2.1499999, 0.1),
+"format": 34896613377,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAgABAAMAAwABAAQAAAAEAAEAAgADAAUABQAAAAIAAwAEAAYABgAFAAMAAAAEAAYABgAHAAUABQAHAAAAAAAGAAcA"),
+"name": "house1",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("AAAAAAAAAAD/////AAAAAAAA//8AAAAA////////AAD//wAAAAAAAAAA/////wAA//8AAP//AAAAAAAA//8AAA==")
+}]
+blend_shape_mode = 0
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_i0rqp"]
+resource_name = "house1_house1_door1"
+_surfaces = [{
+"aabb": AABB(0, 0, 0, 1, 2.1499999, 0.1),
+"attribute_data": PackedByteArray("42ZxBtNwI7PrUroPJ46FgetScQZZcW2B42a6D/aNA7O0Qo8EOHmIq4MyUAVWeHWjgzKPBEB5daO0QlAFTXiIq2s6QAFBenek80F/AMp4/qprOn8Aynh3pPNBQAFBev6qvlFxBvaNA7PGPboPWXFtgcY9cQYnjoWBvlG6D9NwI7M8SlAFmndmq7RCjwQ+eRykPEqPBAN5Zqu0QlAF1HccpO45eQJNeIirH0o6A0B5daPuOToDOHmIqx9KeQJWeHWj"),
+"format": 34896613431,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUA"),
+"material": SubResource("StandardMaterial3D_5gli4"),
+"name": "house1",
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("AAAAAAAA////////AAD//wAA//8AAP////8AAAAA//////////9U1f//AAAAAFTV//8AAP//VNX/////AABU1QAAAAAAAP8///8AAP///z8AAAAA////P///AAAAAP8///8AAP///78AAP//////v/////////+/AAAAAP///78AAP//AAD/////////////AAD/////////////AAD//wAA/////1TVAAAAAAAAVNUAAP//AABU1QAAAAD//1TV/z//v/8//7//P/+//z//v6oqqiqqKqoqqiqqKqoqqir+//9//v//f/7//3/+//9//3//f/9//3//f/9//3//f/9//7//f/+//3//v/9//79UVaqqVFWqqlRVqqpUVaqq")
+}]
+blend_shape_mode = 0
+shadow_mesh = SubResource("ArrayMesh_srg0t")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fb22x"]
+size = Vector3(0.99728394, 2.1442947, 0.08630371)
+
+[node name="Door" type="Node3D" unique_id=911639898]
+
+[node name="house1_door1" type="MeshInstance3D" parent="." unique_id=1122161989]
+visible = false
+mesh = SubResource("ArrayMesh_i0rqp")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="house1_door1" unique_id=2101304332]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="house1_door1/StaticBody3D" unique_id=199724935]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.502267, 1.0747597, 0.051940918)
+shape = SubResource("BoxShape3D_fb22x")
+
+[node name="HingeJoint3D" type="HingeJoint3D" parent="house1_door1" unique_id=315538184]
+transform = Transform3D(-4.3711392e-08, 1, -4.3711392e-08, 0, -4.371139e-08, -1.0000001, -1.0000001, -4.371139e-08, 1.9106857e-15, 0, 1.0689844, 0)
+node_a = NodePath("../StaticBody3D")
+angular_limit/enable = true
